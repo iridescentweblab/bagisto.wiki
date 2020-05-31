@@ -1,6 +1,9 @@
 Esses aqui são os passos para instalar Bagisto:
 
-1. PHP & extensions Instalation (30 min)
+1. PHP & extra modules Instalation (30 min)
+
+Extra modules: `sudo apt install openssl php-common php-curl php-json php-mbstring php-mysql php-xml php-zip`
+
 2. Composer create-project bagisto/bagisto (1 min)
 2.1 Grant read/write permissions over storage folder
 3. Create database bagisto: CREATE DATABASE bagisto CHARACTER SET utf8 COLLATE utf8_unicode_ci; (10 min)
